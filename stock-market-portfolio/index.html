@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A clean sample stock market portfolio dashboard built with HTML, CSS and JavaScript." />
+  <title>StockScope | Market Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">StockScope</a>
+    <nav>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#watchlist">Watchlist</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Personal market dashboard</span>
+        <h1>Track a focused portfolio with clarity.</h1>
+        <p>A lightweight front-end project for exploring portfolio allocation, daily movement, and a simple stock watchlist.</p>
+        <a class="button" href="#portfolio">View portfolio</a>
+      </div>
+      <div class="hero-card">
+        <span>Portfolio value</span>
+        <strong id="portfolioValue">$24,860.00</strong>
+        <div class="positive">+$412.60 today · +1.69%</div>
+        <div class="sparkline" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Holdings</span>
+          <h2>Sample portfolio</h2>
+        </div>
+        <p>Demo values only — not live market data.</p>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card"><span>Invested</span><strong>$21,500</strong><small>86.5% deployed</small></article>
+        <article class="stat-card"><span>Total return</span><strong class="positive">+$3,360</strong><small>+15.63%</small></article>
+        <article class="stat-card"><span>Cash</span><strong>$3,360</strong><small>13.5% available</small></article>
+        <article class="stat-card"><span>Positions</span><strong>5</strong><small>Across 4 sectors</small></article>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Company</th><th>Symbol</th><th>Shares</th><th>Value</th><th>Today</th><th>Allocation</th></tr></thead>
+          <tbody>
+            <tr><td>Apple</td><td>AAPL</td><td>25</td><td>$5,740</td><td class="positive">+1.24%</td><td>23.1%</td></tr>
+            <tr><td>Microsoft</td><td>MSFT</td><td>12</td><td>$5,160</td><td class="positive">+0.78%</td><td>20.8%</td></tr>
+            <tr><td>NVIDIA</td><td>NVDA</td><td>30</td><td>$4,980</td><td class="positive">+2.91%</td><td>20.0%</td></tr>
+            <tr><td>Amazon</td><td>AMZN</td><td>18</td><td>$3,600</td><td class="negative">-0.46%</td><td>14.5%</td></tr>
+            <tr><td>JPMorgan</td><td>JPM</td><td>9</td><td>$2,020</td><td class="positive">+0.35%</td><td>8.1%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="watchlist">
+      <div class="section-heading">
+        <div><span class="eyebrow">Ideas</span><h2>Watchlist</h2></div>
+        <button class="ghost-button" id="shuffleButton" type="button">Refresh demo moves</button>
+      </div>
+      <div class="watchlist-grid" id="watchlistGrid"></div>
+    </section>
+
+    <section class="section about" id="about">
+      <span class="eyebrow">About this project</span>
+      <h2>Built to demonstrate practical front-end skills.</h2>
+      <p>This responsive stock market portfolio uses semantic HTML, modern CSS, and vanilla JavaScript. It includes a portfolio summary, holdings table, interactive demo watchlist, responsive navigation, and accessible visual hierarchy.</p>
+      <div class="tech-stack"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span></div>
+      <p class="disclaimer">Educational demo only. Prices and returns shown on this page are fictional examples and should not be used for investment decisions.</p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> StockScope · Demo portfolio project</footer>
+  <script src="script.js"></script>
+</body>
+</html>
